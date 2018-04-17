@@ -21,6 +21,16 @@ https://niteshp27.github.io/jQWaffle/
 * iOS
 * Android
 
+## Download source code
+[Download Link - https://github.com/niteshp27/jQWaffle/archive/master.zip](https://github.com/niteshp27/jQWaffle/archive/master.zip)
+
+## Install via bower
+jQWaffle.js can be installed using bower.
+
+`$ bower install jqwaffle`
+
+
+
 ***
 
 ## Usage:-
