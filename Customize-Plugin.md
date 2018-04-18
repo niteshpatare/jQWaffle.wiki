@@ -23,10 +23,12 @@
 
      `}`
 
-5. Run the below NPM commands.**
+5. Run the below NPM commands.
+
     **`npm install`**
 
-6. Run npm build command to compile JS files to vanilla Js. They are found in lib folder after compilation.**
+6. Run npm build command to compile JS files to vanilla Js. They are found in lib folder after compilation.
+
     **`npm run build`**
 
 7. Copy the assets folder from lib folder to the MyProjects folder.
