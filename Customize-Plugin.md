@@ -9,7 +9,7 @@
 4. Incase you needs to customize the javascript. E.g. Make a call to another background service on opening the waffle plugin call, visit code section where we have the below code
 
 
-     `if ( settings.waffleMenuAction === settings.waffleMenuActionList.open ) {
+     if ( settings.waffleMenuAction === settings.waffleMenuActionList.open ) {
 
          element.each( (e) => {
 
@@ -21,7 +21,7 @@
 
          });
 
-     }`
+     }
 
 5. Run the below NPM commands.
 
