@@ -9,10 +9,10 @@ A jQuery implementation of the Waffle navigation in Office 365.
 * Cross-browser and platform
 * Customizable look and feel.
 
-***
 
 ## Examples
 https://niteshp27.github.io/jQWaffle/
+
 
 ## Where is it being tested?
 * Microsoft Internet Explorer 10+ (Standards Mode)
@@ -23,19 +23,26 @@ https://niteshp27.github.io/jQWaffle/
 * iOS
 * Android
 
-***
+
 
 ## Download source code
 [Download Link - https://github.com/niteshp27/jQWaffle/archive/master.zip](https://github.com/niteshp27/jQWaffle/archive/master.zip)
 
-***
+
+
 
 ## Install via bower
 jQWaffle.js can be installed using bower.
 
 `$ bower install jqwaffle`
 
+
+
+
 ***
+
+
+
 
 ## Download Dist Folder
 ### Included in HTML 
@@ -46,19 +53,27 @@ The navbar HTML markup for topbar navigation, admin slide and waffle menu slide.
 
 `<link rel="stylesheet" href="PATH_TO_FILE/waffle.css" />`
 
-### Included in CSS
+### Included in JS
 `<!-- included the core styles -->`
 
-`<link rel="stylesheet" href="PATH_TO_FILE/waffle.css" />`
+`<link rel="stylesheet" href="PATH_TO_FILE/waffle.js" />`
+
+
+
 
 ***
+
+
+
 
 ## For source code and customization refer the src folder
 
 ## Default Usage In Js:-
 `Initiaization- $('body').jQWaffle();`
 
-***
+
+
+
 
 ## Initiate Default Functions:-
 
