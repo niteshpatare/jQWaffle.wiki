@@ -9,19 +9,19 @@
 4. Incase you needs to customize the javascript. E.g. Make a call to another background service on opening the waffle plugin call, visit code section where we have the below code
 
 
-     `if ( settings.waffleMenuAction === settings.waffleMenuActionList.open ) {`
+     `if ( settings.waffleMenuAction === settings.waffleMenuActionList.open ) {
 
-         `element.each( (e) => {`
+         element.each( (e) => {
 
-           `console.log(element+'Open waffleMenuAction code');`
+           console.log(element+'Open waffleMenuAction code');
 
-           `$navFlyMenu.addClass("showMe");`
+           $navFlyMenu.addClass("showMe");
 
-           `//Custom code call to background service add`
+           //Custom code call to background service add
 
-         `});`
+         });
 
-     `}`
+     }`
 
 5. Run the below NPM commands.
 
