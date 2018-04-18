@@ -60,13 +60,11 @@ The navbar HTML markup for topbar navigation, admin slide and waffle menu slide.
 
 
 
+**_For source code and customization refer the src folder_**
+
 
 ***
 
-
-
-
-## For source code and customization refer the src folder
 
 ## Default Usage In Js:-
 `Initiaization- $('body').jQWaffle();`
