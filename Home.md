@@ -32,6 +32,39 @@ jQWaffle.js can be installed using bower.
 
 
 ***
+## Download Dist Folder
+### Included in HTML 
+The navbar HTML markup for topbar navigation, admin slide and waffle menu slide.
 
-## Usage:-
+### Included in CSS
+`<!-- included the core styles -->`
+`<link rel="stylesheet" href="PATH_TO_FILE/waffle.css" />`
+
+### Included in CSS
+`<!-- included the core styles -->`
+`<link rel="stylesheet" href="PATH_TO_FILE/waffle.css" />`
+
+## For source code and customization refer the src folder
+
+## Default Usage In Js:-
 `Initiaization- $('body').jQWaffle();`
+
+## Initiate Default Functions:-
+
+### Open Waffle Menu
+`$('body').jQWaffle({ 'waffleMenuAction': 'open', });`
+
+### Close Waffle Menu
+`$('body').jQWaffle({ 'waffleMenuAction': 'close', });`
+
+### Toggle (Show/Hide) Waffle Menu
+`$('body').jQWaffle({ 'waffleMenuAction': 'toggle', });`
+
+### Open Account Menu
+`$('body').jQWaffle({ 'accountMenuAction': 'open', });`
+
+### Close Account Menu
+`$('body').jQWaffle({ 'accountMenuAction': 'close', });`
+
+### Toggle (Show/Hide) Account Menu
+`$('body').jQWaffle({ 'accountMenuAction': 'toggle', });`
