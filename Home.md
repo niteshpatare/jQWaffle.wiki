@@ -11,7 +11,7 @@ A jQuery implementation of the Waffle navigation in Office 365.
 
 
 ## Examples
-https://niteshp27.github.io/jQWaffle/
+https://niteshpatare.github.io/jQWaffle/
 
 
 ## Where is it being tested?
@@ -26,7 +26,7 @@ https://niteshp27.github.io/jQWaffle/
 
 
 ## Download source code
-[Download Link - https://github.com/niteshp27/jQWaffle/archive/master.zip](https://github.com/niteshp27/jQWaffle/archive/master.zip)
+[Download Link - https://github.com/niteshpatare/jQWaffle/archive/master.zip](https://github.com/niteshpatare/jQWaffle/archive/master.zip)
 
 
 
